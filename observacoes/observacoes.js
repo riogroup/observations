@@ -139,6 +139,10 @@
             {dia: 29,mes: 10,ano: 2026,nome:  "1m60: Ocultação", link:"observacoes/1m60.html?obs=Evelyn, Matheus, Alan&proj=OP2026B-004 - Study of small bodies in the Solar System with stellar occultations&PI=Julio Ignacio Bueno de Camargo&det=sparc4&links=2005 RM43:https://lesia.obspm.fr/lucky-star/occ.php?p=151649&plano=plano_da_noite/2026B/plano_da_noite_1m60_backup__2026-11-29.txt&Nota=nota-1m60.json&alvos=1871 Astyanax (1971 FF),17365 Thymbraeus (1978 VF11)&campos=2026 ED138", classe: "event-1m60"},
             {dia: 11,mes: 11,ano: 2026,nome:  "1m60: Ocultação", link:"observacoes/1m60.html?obs=Giovana, Matheus, Luís&proj=OP2026B-004 - Study of small bodies in the Solar System with stellar occultations&PI=Julio Ignacio Bueno de Camargo&det=sparc4&links=Thereus:https://lesia.obspm.fr/lucky-star/predp0.php&campos=2026 ED138&plano=plano_da_noite/2026B/plano_da_noite_1m60_backup__2026-12-11.txt", classe: "event-1m60"},
             {dia: 19,mes: 11,ano: 2026,nome:  "1m60: Ocultação", link:"observacoes/1m60.html?obs=Christian, Fabrício, Luís&proj=OP2026B-004 - Study of small bodies in the Solar System with stellar occultations&PI=Julio Ignacio Bueno de Camargo&det=sparc4&campos=2026 ED138&plano=plano_da_noite/plano_da_noite_1m60_backup__2026-12-19.txt", classe: "event-1m60"},
+
+
+//  --- 2027 ---
+
                 
         // SO2027A-004 - Photometric Characterization of 2002 KX14, Goibniu, and 2013 KY18 for Ellipsoidal Shape Modeling
             {dia: 03,mes: 5,ano: 2027,nome: "SOAR: Rotação", link:"observacoes/soar.html?obs=Giuliano Margoti&proj=SO2027A-004 - Photometric Characterization of 2002 KX14, Goibniu, and 2013 KY18 for Ellipsoidal Shape Modeling&PI=Giuliano Margoti&alvos=2002 KX14, Goibniu, 2013 KY18&det=goodman", classe: "event-soar"},
@@ -146,5 +150,16 @@
             {dia: 09,mes: 5,ano: 2027,nome: "SOAR: Rotação", link:"observacoes/soar.html?obs=Giuliano Margoti&proj=SO2027A-004 - Photometric Characterization of 2002 KX14, Goibniu, and 2013 KY18 for Ellipsoidal Shape Modeling&PI=Giuliano Margoti&alvos=2002 KX14, Goibniu, 2013 KY18&det=goodman", classe: "event-soar"},
             {dia: 27,mes: 5,ano: 2027,nome: "SOAR: Rotação", link:"observacoes/soar.html?obs=Giuliano Margoti&proj=SO2027A-004 - Photometric Characterization of 2002 KX14, Goibniu, and 2013 KY18 for Ellipsoidal Shape Modeling&PI=Giuliano Margoti&alvos=2002 KX14, Goibniu, 2013 KY18&det=goodman", classe: "event-soar"},
             {dia: 29,mes: 5,ano: 2027,nome: "SOAR: Rotação", link:"observacoes/soar.html?obs=Giuliano Margoti&proj=SO2027A-004 - Photometric Characterization of 2002 KX14, Goibniu, and 2013 KY18 for Ellipsoidal Shape Modeling&PI=Giuliano Margoti&alvos=2002 KX14, Goibniu, 2013 KY18&det=goodman", classe: "event-soar"},
+
+        // SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations
+            {dia: 26,mes: 2,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 11,mes: 3,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},    
+            {dia: 14,mes: 3,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 15,mes: 3,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 18,mes: 3,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 21,mes: 4,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 05,mes: 6,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 24,mes: 6,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
+            {dia: 31,mes: 6,ano: 2027,nome: "SOAR: Ocultação", link:"observacoes/soar.html?obs=Julio Camargo&proj=SO2027A-008 - High angular resolution study of small Solar System bodies through stellar occultations&PI=Julio Camargo&det=HRCam2", classe: "event-soar"},
 
         ];
